@@ -1,16 +1,16 @@
 #EXTM3U
-
-#EXTINF:-1 tvg-id="GSTV Live Stream auto" tvg-name="GSTV Auto" tvg-logo="https://goodshepherdtv.com/images/logo.png" group-title="GSTV Live",Good Shepherd TV (Auto / متعدد الجودات)
+#EXTINF:29,GSTV Live Stream auto.m3u8
+#EXTVLCOPT:network-caching=1000
 https://shamsalmasryeen.com/hls/test.m3u8
-
-#EXTINF:-1 tvg-id="GSTV Live Stream 1080" tvg-name="GSTV 1080p" tvg-logo="https://goodshepherdtv.com/images/logo.png" group-title="GSTV Live",Good Shepherd TV [1080p FHD]
+#EXTINF:0,GSTV Live Stream 1080.m3u8
+#EXTVLCOPT:network-caching=1000
 https://shamsalmasryeen.com/hls/test_hi/index.m3u8
-
-#EXTINF:-1 tvg-id="GSTV Live Stream 720" tvg-name="GSTV 720p" tvg-logo="https://goodshepherdtv.com/images/logo.png" group-title="GSTV Live",Good Shepherd TV [720p HD]
+#EXTINF:0,GSTV Live Stream 720.m3u8
+#EXTVLCOPT:network-caching=1000
 https://shamsalmasryeen.com/hls/test_mid/index.m3u8
-
-#EXTINF:-1 tvg-id="GSTV Live Stream 360" tvg-name="GSTV 360p" tvg-logo="https://goodshepherdtv.com/images/logo.png" group-title="GSTV Live",Good Shepherd TV [360p SD]
+#EXTINF:0,GSTV Live Stream 360.m3u8
+#EXTVLCOPT:network-caching=1000
 https://shamsalmasryeen.com/hls/test_low/index.m3u8
-
-#EXTINF:-1 tvg-id="GSTV Live Stream 240" tvg-name="GSTV 240p" tvg-logo="https://goodshepherdtv.com/images/logo.png" group-title="GSTV Live",Good Shepherd TV [240p Low]
+#EXTINF:0,GSTV Live Stream 240.m3u8
+#EXTVLCOPT:network-caching=1000
 https://shamsalmasryeen.com/hls/test_lowest/index.m3u8
